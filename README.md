@@ -18,7 +18,7 @@ Off the clock I am a musician and a Linux user, which is how the projects below 
 
 Noise gate · amp · modulation · delay · reverb · IR cab · preset LED color · tuner and bypass · JSON import/export · EN / PT
 
-<a href="https://github.com/rmsramos/multifx-editor"><img src="https://raw.githubusercontent.com/rmsramos/multifx-editor/main/docs/images/screenshot-rig-en.png" width="720" alt="MultiFX Editor screenshot: Rig view, the signal chain drawn as a pedalboard"></a>
+<a href="https://github.com/rmsramos/multifx-editor"><img src="https://raw.githubusercontent.com/rmsramos/multifx-editor/main/docs/images/app-rig-en.png" width="720" alt="MultiFX Editor screenshot: Rig view, the signal chain drawn as a pedalboard"></a>
 
 ### Teclume ⌨️
 
